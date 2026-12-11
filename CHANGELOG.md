@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Updated Electron to 44.10.0 and undici and fast-uri to their latest security fixes. Build tooling now uses tar 7.5.24 and cross-spawn 7.1.2.
+
 ## 1.0.1
 
 - Form fields with Turkish letters such as ş, ğ and ı now preview at the right size, in the same font the saved file uses. Before, the preview switched to an oversized fallback font (the saved file was already correct).
