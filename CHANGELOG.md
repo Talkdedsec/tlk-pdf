@@ -2,7 +2,7 @@
 
 ## 1.0.2
 
-- Updated Electron to 44.10.0 and the undici, fast-uri and tar dependencies to their latest security fixes.
+- Updated Electron to 44.10.0 and undici and fast-uri to their latest security fixes. Build tooling now uses tar 7.5.24 and cross-spawn 7.1.2.
 
 ## 1.0.1
 
